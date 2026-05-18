@@ -1,0 +1,5 @@
+Port Scan Results for 192.268.1.10
+==================================================
+[-] Host 192.268.1.10 is unreachable.
+
+[+] Port scanning complete.

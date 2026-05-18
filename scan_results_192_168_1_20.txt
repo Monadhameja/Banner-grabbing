@@ -1,0 +1,19 @@
+Port Scan Results for 192.168.1.20
+==================================================
+[-] OS detection failed or insufficient data.
+
+Port Scan Results:
+[+] 192.168.1.20:21 is open - ftp - 
+[+] 192.168.1.20:22 is filtered - ssh - 
+[+] 192.168.1.20:23 is filtered - telnet - 
+[+] 192.168.1.20:25 is filtered - smtp - 
+[+] 192.168.1.20:53 is filtered - domain - 
+[+] 192.168.1.20:80 is filtered - http - 
+[+] 192.168.1.20:110 is filtered - pop3 - 
+[+] 192.168.1.20:143 is filtered - imap - 
+[+] 192.168.1.20:443 is filtered - https - 
+[+] 192.168.1.20:587 is filtered - submission - 
+[+] 192.168.1.20:3306 is filtered - mysql - 
+[+] 192.168.1.20:8080 is filtered - http-proxy - 
+
+[+] Port scanning complete.

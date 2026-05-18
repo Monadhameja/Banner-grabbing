@@ -1,0 +1,19 @@
+Port Scan Results for 172.20.10.4
+==================================================
+[-] OS detection failed or insufficient data.
+
+Port Scan Results:
+[+] 172.20.10.4:21 is closed - ftp - 
+[+] 172.20.10.4:22 is closed - ssh - 
+[+] 172.20.10.4:23 is closed - telnet - 
+[+] 172.20.10.4:25 is closed - smtp - 
+[+] 172.20.10.4:53 is closed - domain - 
+[+] 172.20.10.4:80 is closed - http - 
+[+] 172.20.10.4:110 is closed - pop3 - 
+[+] 172.20.10.4:143 is closed - imap - 
+[+] 172.20.10.4:443 is closed - https - 
+[+] 172.20.10.4:587 is closed - submission - 
+[+] 172.20.10.4:3306 is closed - mysql - 
+[+] 172.20.10.4:8080 is closed - http-proxy - 
+
+[+] Port scanning complete.
